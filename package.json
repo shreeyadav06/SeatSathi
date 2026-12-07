@@ -32,7 +32,7 @@
   },
   "optionalDependencies": {
     "protobufjs": "^7.6.5",
-    "ws": "^8.21.0"
+    "ws": "^8.23.1"
   },
   "overrides": {
     "@grpc/grpc-js": "^1.13.6"
